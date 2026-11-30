@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="Download the latest version of My App for Android.">
+  <title>My App — Get the latest version</title>
+  <style>
+    :root { color-scheme: dark; --bg:#101114; --panel:#191a1f; --muted:#a3a5b0; --text:#f7f7fa; --accent:#b7f36b; --line:#2b2c33; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; background:radial-gradient(ellipse at 75% 12%,#27321d 0,transparent 34%),var(--bg); color:var(--text); font:16px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; }
+    a { color:inherit; }
+    .wrap { width:min(1080px,calc(100% - 40px)); margin:auto; }
+    header { height:84px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #ffffff12; }
+    .brand { display:flex; gap:12px; align-items:center; font-weight:750; letter-spacing:-.03em; }
+    .logo { width:38px;height:38px;border-radius:12px;background:var(--accent);color:#17200e;display:grid;place-items:center;font-size:20px;font-weight:900; }
+    .top-link { color:var(--muted); text-decoration:none; font-size:14px; }
+    .top-link:hover { color:var(--text); }
+    main { padding:92px 0 70px; display:grid; grid-template-columns:1.15fr .85fr; gap:64px; align-items:center; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.16em; font-weight:750; font-size:12px; }
+    h1 { font-size:clamp(48px,7vw,78px); line-height:.99; letter-spacing:-.065em; margin:18px 0 22px; max-width:650px; }
+    .intro { max-width:520px; color:var(--muted); font-size:18px; }
+    .card { border:1px solid var(--line); background:linear-gradient(145deg,#202127,#17181c); border-radius:24px; padding:28px; box-shadow:0 24px 80px #0005; }
+    .download-card { margin-top:34px; max-width:510px; }
+    .card-top { display:flex; align-items:flex-start; justify-content:space-between; gap:16px; }
+    .card h2 { margin:0 0 5px; font-size:21px; letter-spacing:-.03em; }
+    .subtle { color:var(--muted); font-size:14px; }
+    .badge { color:var(--accent); background:#b7f36b16; border:1px solid #b7f36b35; padding:5px 10px; border-radius:99px; font-size:12px; white-space:nowrap; }
+    .details { border-top:1px solid var(--line); margin:22px 0 18px; padding-top:16px; display:flex; justify-content:space-between; color:var(--muted); font-size:13px; gap:12px; }
+    .button { display:flex; justify-content:center; align-items:center; gap:10px; width:100%; min-height:54px; padding:12px 18px; border-radius:13px; background:var(--accent); color:#17200e; font-weight:800; text-decoration:none; transition:transform .15s,filter .15s; }
+    .button:hover { transform:translateY(-2px); filter:brightness(1.05); }
+    .button[aria-disabled="true"] { opacity:.58; pointer-events:none; }
+    .status { min-height:21px; margin:12px 0 0; color:var(--muted); font-size:13px; text-align:center; }
+    .art { min-height:390px; display:grid; place-items:center; position:relative; }
+    .orb { width:min(310px,70vw); aspect-ratio:1; border-radius:36%; transform:rotate(-12deg); background:linear-gradient(145deg,#d9ffa5,#83c841 65%,#4c8426); box-shadow:0 0 100px #9bdd4b25, inset 12px 12px 35px #ffffff5c,inset -20px -20px 35px #33521c55; display:grid; place-items:center; }
+    .orb span { transform:rotate(12deg); font-size:130px; filter:drop-shadow(0 12px 12px #29401455); }
+    .float { position:absolute; border:1px solid #ffffff20; background:#1b1c21dd; border-radius:14px; padding:12px 16px; box-shadow:0 12px 32px #0004; font-size:13px; }
+    .float.one { top:38px;right:4px; }.float.two { bottom:40px;left:0; }
+    .admin { margin:10px 0 72px; display:grid; grid-template-columns:1fr auto; align-items:center; gap:24px; border:1px solid var(--line); background:#15161a; border-radius:20px; padding:25px 28px; }
+    .admin h2 { font-size:17px; margin:0 0 4px; }.admin p { margin:0; color:var(--muted); font-size:14px; }
+    .admin-link { text-decoration:none; border:1px solid #41434b; padding:11px 16px; border-radius:11px; font-size:14px; font-weight:700; white-space:nowrap; }
+    .admin-link:hover { border-color:var(--accent); color:var(--accent); }
+    footer { border-top:1px solid #ffffff12; color:#858792; font-size:13px; padding:22px 0 30px; display:flex; justify-content:space-between; gap:12px; }
+    @media(max-width:760px) { main { padding:62px 0 46px; grid-template-columns:1fr; gap:18px; } .art { min-height:300px; grid-row:1; } .orb { width:230px; }.orb span {font-size:96px}.float.one{right:2px}.float.two{left:4px} h1{font-size:56px} .admin{grid-template-columns:1fr} .admin-link{text-align:center} footer{flex-direction:column} }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#" aria-label="My App home" style="text-decoration:none"><span class="logo">M</span><span>My App</span></a>
+    <a class="top-link" href="https://github.com/haibhaihacker/My-app/releases" target="_blank" rel="noopener">Release notes ↗</a>
+  </header>
+  <main class="wrap">
+    <section>
+      <div class="eyebrow">A better way to get things done</div>
+      <h1>Your next<br>favorite app.</h1>
+      <p class="intro">Get the latest Android release of My App. Download the APK directly and install it on your device.</p>
+      <div class="card download-card">
+        <div class="card-top"><div><h2 id="version">Latest Android version</h2><div class="subtle" id="release-date">Checking for the latest release…</div></div><span class="badge">ANDROID APK</span></div>
+        <div class="details"><span id="file-name">APK download</span><span id="file-size">—</span></div>
+        <a class="button" id="download" href="https://github.com/haibhaihacker/My-app/releases" aria-disabled="true" target="_blank" rel="noopener"><span>↓</span> <span id="button-label">Finding latest APK…</span></a>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+    <div class="art" aria-hidden="true"><div class="orb"><span>✦</span></div><div class="float one">✦ &nbsp; Made for everyday</div><div class="float two">● &nbsp; Latest version, always</div></div>
+  </main>
+  <section class="wrap admin" aria-labelledby="admin-heading">
+    <div><h2 id="admin-heading">App administrator?</h2><p>Publish a new GitHub release with the updated APK. The download page will pick it up automatically.</p></div>
+    <a class="admin-link" href="https://github.com/haibhaihacker/My-app/releases/new" target="_blank" rel="noopener">Manage app releases ↗</a>
+  </section>
+  <footer class="wrap"><span>© <span id="year"></span> My App</span><span>Only install APKs from sources you trust.</span></footer>
+  <script>
+    const repo = 'haibhaihacker/My-app';
+    const button = document.getElementById('download');
+    const setStatus = (message) => { document.getElementById('status').textContent = message; };
+    document.getElementById('year').textContent = new Date().getFullYear();
+    fetch(`https://api.github.com/repos/${repo}/releases/latest`, { headers: { Accept: 'application/vnd.github+json' } })
+      .then(response => { if (!response.ok) throw new Error('No published release is available yet.'); return response.json(); })
+      .then(release => {
+        const apk = (release.assets || []).find(asset => asset.name.toLowerCase().endsWith('.apk'));
+        if (!apk) throw new Error('The latest release does not include an APK file yet.');
+        document.getElementById('version').textContent = release.name || release.tag_name || 'Latest Android version';
+        document.getElementById('release-date').textContent = `Released ${new Date(release.published_at).toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' })}`;
+        document.getElementById('file-name').textContent = apk.name;
+        document.getElementById('file-size').textContent = `${(apk.size / 1048576).toFixed(1)} MB`;
+        button.href = apk.browser_download_url;
+        button.setAttribute('aria-disabled', 'false');
+        document.getElementById('button-label').textContent = 'Download for Android';
+        setStatus('APK ready to download.');
+      })
+      .catch(error => {
+        document.getElementById('version').textContent = 'APK coming soon';
+        document.getElementById('release-date').textContent = 'No downloadable APK found';
+        document.getElementById('button-label').textContent = 'Download unavailable';
+        setStatus(error.message);
+      });
+  </script>
+</body>
+</html>
